@@ -1,0 +1,22 @@
+const tracks = [
+"Alsace - Vallée de Munster Descente – 10 km",
+"Alsace - Vallée de Munster Montée – 10 km",
+"Alsace - Forêt de Munster – 6 km",
+"Alsace - Luttenbach près Munster – 7 km",
+"Alsace - Col du petit Ballon – 5 km",
+"Alsace - Sommet de Munster – 5 km",
+"Alsace - Steigenbach – 8 km",
+"Alsace - Forêt de Saverne – 9 km",
+"Alsace - Obersteigen – 4 km",
+"Alsace - La traversée de La Mossig – 4 km",
+"Wales - Cwmbiga – Afon Biga – 11 km",
+"Wales - Afron Biga – Cwmbiga – 11 km",
+"Wales - Cwmbiga – Fedw Fain – 6 km",
+"Wales - Fedw Fain – Cwmbiga – 6 km",
+"Wales - Banc Gwyn – Afon Biga – 5 km",
+"Wales - Afon Biga – Banc Gwyn – 5 km",
+"Wales - Afon Bidno – Severn – 4 km",
+"Wales - Severn – Afon Bidno – 4 km",
+"Ghiacciodromo Livigno – Main Circuit – 0.90 km",
+"Ghiacciodromo Livigno – Main Circuit Reverse – 0.90 km"
+];

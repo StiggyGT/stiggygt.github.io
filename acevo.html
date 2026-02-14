@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <title>Random Simracing - Assetto Corsa Evo Randomiser</title>
+      <script src="js/acevocars.js"></script>
+      <script src="js/acevotracks.js"></script>
+      <link rel="stylesheet" href="css/style.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap" rel="stylesheet">
+   </head>
+
+
+   <body>
+      <header>
+         <h1>Random Simracing</h1>
+         <a href="index.html"><span class="link"></span></a>
+      </header>
+      
+      <div id="title">
+         <img src="img/acevo.png" width="500" alt="Assetto Corsa Evo">
+      </div>
+      
+      <div id="randomiser">
+         <p> <span id="Car">Car</span> <br/>
+         <span id="Track">Track</span></p>
+         <button class="button" onclick="showRandom()">Randomise!</button>
+      </div>
+   
+      <script>        
+            function showRandom() {
+            
+               Car.style.opacity = 0;
+               Track.style.opacity = 0;
+               setTimeout(function(){ 
+         
+     
+                  const randomCar = Math.floor(Math.random() * cars.length);
+               
+                  const randomTrack = Math.floor(Math.random() * tracks.length);
+                  
+                  document.getElementById("Car").innerHTML = cars[randomCar];
+                  document.getElementById("Track").innerHTML = tracks[randomTrack];
+                  Car.style.opacity = 1;
+                  Track.style.opacity = 1;
+               
+               },400);
+            };
+      </script>
+   
+   </body>
+
+</html>
